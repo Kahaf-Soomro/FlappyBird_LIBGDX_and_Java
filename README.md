@@ -1,6 +1,7 @@
 # FlappyBird
 
 A lightweight, cross-platform Flappy Bird clone built from scratch using the Java-based libGDX framework. It features core gameplay mechanics, obstacle generation, collision detection, and a high-score system.
+I have created this clone only using Java aswell, using its Swign Library but LibGDX is honestly much more easier and fun to use.
 
 A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
 
